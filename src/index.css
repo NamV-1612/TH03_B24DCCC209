@@ -1,0 +1,44 @@
+/* src/index.css */
+
+
+body {
+  font-family: Consolas;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4;
+}
+
+
+h1, h2, h3, h4, h5, h6 {
+  text-align: center;
+}
+
+.app-container {
+  width: 100%;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+
+input, select, textarea, button {
+  font-family: inherit;
+  font-size: 1rem;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+button {
+  cursor: pointer;
+  background-color: #7b7b7b;
+  color: white;
+  border: none;
+}
+
+button:hover {
+  background-color: #ff0000;
+}
+
